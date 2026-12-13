@@ -1,12 +1,196 @@
-h1 {
-color: purple;
+body {
+background-color: #0e0e10;
+color: #ffffff;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
 }
-</style>
 
-<h1>Bienvenue sur mon site !</h1>
+/* Barre supérieure */
+header {
+width: 100%;
+max-width: 600px;
+padding: 16px 20px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #161618;
+border-bottom: 1px solid #242426;
+}
 
-<p>Coucou ! Voici mon premier site Internet.</p>
+.brand {
+display: flex;
+align-items: center;
+gap: 12px;
+font-weight: 600;
+font-size: 1.15rem;
+}
 
-<button onclick="alert('Bienvenue !')">
-Clique ici !
-</button>
+.brand-icon {
+width: 36px;
+height: 36px;
+background-color: #2aabee;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.brand-icon svg {
+width: 18px;
+height: 18px;
+fill: #ffffff;
+transform: translate(-1px, 1px);
+}
+
+.btn-top {
+background-color: #2aabee;
+color: #ffffff;
+text-decoration: none;
+padding: 9px 20px;
+border-radius: 999px;
+font-size: 0.85rem;
+font-weight: 700;
+letter-spacing: 0.4px;
+}
+
+/* Carte centrale */
+.card {
+background-color: #1c1c1e;
+width: 92%;
+max-width: 440px;
+margin-top: 14px;
+padding: 36px 24px 32px;
+border-radius: 22px;
+text-align: center;
+box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+h1 {
+font-size: 1.75rem;
+font-weight: 700;
+margin-bottom: 8px;
+}
+
+.subtitle {
+color: #8e8e93;
+font-size: 1rem;
+margin-bottom: 22px;
+}
+
+.description {
+font-size: 1.05rem;
+line-height: 1.45;
+color: #f2f2f7;
+margin-bottom: 22px;
+}
+
+/* Badge prix */
+.price-pill {
+display: inline-block;
+background-color: #1e2d38;
+color: #38b6ff;
+padding: 10px 24px;
+border-radius: 999px;
+font-weight: 600;
+font-size: 1rem;
+margin-bottom: 24px;
+}
+
+/* Bloc déroulant */
+details {
+background-color: #161618;
+border: 1px solid #2c2c2e;
+border-radius: 14px;
+padding: 15px 18px;
+text-align: left;
+margin-bottom: 24px;
+cursor: pointer;
+}
+
+summary {
+font-size: 1rem;
+font-weight: 500;
+color: #f2f2f7;
+list-style: none;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+summary::-webkit-details-marker {
+display: none;
+}
+
+summary::after {
+content: "⌄";
+font-size: 1.3rem;
+color: #8e8e93;
+line-height: 1;
+}
+
+details[open] summary::after {
+content: "⌃";
+}
+
+.details-content {
+margin-top: 12px;
+padding-top: 12px;
+border-top: 1px solid #262629;
+color: #aeaeb2;
+font-size: 0.92rem;
+line-height: 1.6;
+}
+
+/* Bouton principal */
+.btn-main {
+display: block;
+width: 100%;
+background-color: #2aabee;
+color: #ffffff;
+text-decoration: none;
+padding: 17px 20px;
+border-radius: 999px;
+font-weight: 700;
+font-size: 0.95rem;
+letter-spacing: 0.6px;
+text-transform: uppercase;
+transition: background-color 0.2s ease;
+}
+
+.btn-main:hover {
+background-color: #229ed9;
+}
+
+.footer-note {
+margin-top: 24px;
+color: #8e8e93;
+font-size: 0.92rem;
+line-height: 1.55;
+}
+
+.footer-note strong {
+color: #ffffff;
+font-weight: 600;
+}
+
+<p class="description">Catalogue exclusif, planning et contact disponible</p>
+
+<div class="price-pill">30€</div>
+
+<details>
+<summary>8 catégories</summary>
+<div class="details-content">
+Catalogue exclusif, planning mis à jour et contact disponible.
+</div>
+</details>
+
+<a href="https://votre-lien-de-paiement-ou-acces.com" class="btn-main">
+REJOINDRE L'ACCÈS VIPOS
+</a>
+
+<p class="footer-note">
+Vous êtes invité à rejoindre <strong>Acces vipos</strong>.<br>
+Cliquez ci-dessus pour rejoindre.
+</p>
